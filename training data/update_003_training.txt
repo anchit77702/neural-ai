@@ -1,0 +1,129 @@
+# ============================================================
+# UPDATE 003 — TYPED IS-A RELATIONSHIPS + MULTI-HOP INFERENCE
+# Purpose: test the new "isa" syntax and multi-hop inference engine.
+# Builds real multi-level taxonomies (3-4 hops deep) so the chain
+# walker has something genuine to demonstrate, not just one-step
+# facts. Run AFTER training.txt + update_002_training.txt.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# FOOD TAXONOMY (4 levels deep)
+# apple -> fruit -> food -> substance
+# ------------------------------------------------------------
+
+apple isa fruit
+banana isa fruit
+orange isa fruit
+mango isa fruit
+
+fruit isa food
+bread isa food
+rice isa food
+cheese isa food
+
+food isa substance
+water isa substance
+
+substance isa matter
+
+
+# ------------------------------------------------------------
+# ANIMAL TAXONOMY (4 levels deep)
+# dog -> mammal -> animal -> living_thing
+# ------------------------------------------------------------
+
+dog isa mammal
+cat isa mammal
+horse isa mammal
+cow isa mammal
+mouse isa mammal
+lion isa mammal
+
+bird isa animal
+fish isa animal
+mammal isa animal
+
+animal isa living_thing
+plant isa living_thing
+tree isa living_thing
+flower isa living_thing
+
+living_thing isa thing
+
+
+# ------------------------------------------------------------
+# VEHICLE TAXONOMY (3 levels deep)
+# car -> vehicle -> machine
+# ------------------------------------------------------------
+
+car isa vehicle
+bike isa vehicle
+truck isa vehicle
+
+vehicle isa machine
+
+
+# ------------------------------------------------------------
+# OBJECT TAXONOMY (3 levels deep)
+# pen -> tool -> object
+# ------------------------------------------------------------
+
+pen isa tool
+pencil isa tool
+eraser isa tool
+
+tool isa object
+chair isa object
+table isa object
+book isa object
+ball isa object
+
+object isa thing
+
+
+# ------------------------------------------------------------
+# PEOPLE TAXONOMY (3 levels deep)
+# teacher -> job -> role
+# ------------------------------------------------------------
+
+teacher isa job
+student isa job
+
+job isa role
+
+boy isa person
+girl isa person
+man isa person
+woman isa person
+child isa person
+
+person isa living_thing
+
+
+# ------------------------------------------------------------
+# NEW VOCABULARY THIS UPDATE
+# A handful of genuinely new concepts to keep the neuron count
+# growing, not just retyping existing words.
+# ------------------------------------------------------------
+
+mammal
+mammal animal warm_blooded
+
+living_thing
+living_thing breathes
+
+substance
+substance physical
+
+matter
+matter physical
+
+machine
+machine made
+
+role
+role job_related
+
+thing
+thing exists

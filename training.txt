@@ -1,0 +1,672 @@
+# ============================================================
+# UPDATE 012 — TYPED RELATIONSHIP VOCABULARY REBUILD
+# Purpose: re-teach the core vocabulary using the clean typed
+# syntax. After a memory wipe, this file (with training.txt
+# being replaced going forward) gives the brain a fresh start
+# with IS, ISA, LIKE, LEADS, and their negatives throughout.
+#
+# Structure:
+#   1. Core categories (grammar anchors)
+#   2. Animals — ISA chains + IS properties
+#   3. Food — ISA chains + IS properties
+#   4. People and jobs
+#   5. Objects and places
+#   6. Nature
+#   7. Numbers and function words
+#   8. Qualities (adjective anchors)
+#   9. LIKE relationships (similarity)
+#  10. Negative relationships (IS_NOT, ISA_NOT)
+#  11. LEADS chains (common sense)
+#  12. Experiences (::)
+# ============================================================
+
+
+# ------------------------------------------------------------
+# 1. CORE CATEGORIES
+# ------------------------------------------------------------
+
+thing
+living_thing ISA thing
+object ISA thing
+place ISA thing
+substance ISA thing
+
+animal ISA living_thing
+plant ISA living_thing
+person ISA living_thing
+
+mammal ISA animal
+bird ISA animal
+fish ISA animal
+insect ISA animal
+reptile ISA animal
+
+food ISA substance
+fruit ISA food
+vegetable ISA food
+
+vehicle ISA object
+furniture ISA object
+tool ISA object
+building ISA object
+weapon ISA object
+
+
+# ------------------------------------------------------------
+# 2. ANIMALS — ISA + IS properties
+# ------------------------------------------------------------
+
+dog ISA mammal
+dog IS loyal
+dog IS friendly
+dog IS big
+
+cat ISA mammal
+cat IS quiet
+cat IS independent
+
+wolf ISA mammal
+wolf IS wild
+wolf IS dangerous
+
+lion ISA mammal
+lion IS fierce
+lion IS big
+
+horse ISA mammal
+horse IS big
+horse IS fast
+horse IS strong
+
+cow ISA mammal
+cow IS big
+cow IS gentle
+
+mouse ISA mammal
+mouse IS small
+mouse IS fast
+
+rabbit ISA mammal
+rabbit IS small
+rabbit IS soft
+rabbit IS fast
+
+bear ISA mammal
+bear IS big
+bear IS strong
+
+deer ISA mammal
+deer IS fast
+deer IS gentle
+
+dolphin ISA mammal
+dolphin IS smart
+dolphin IS fast
+dolphin IS friendly
+
+whale ISA mammal
+whale IS big
+
+fox ISA mammal
+fox IS clever
+fox IS fast
+
+squirrel ISA mammal
+squirrel IS small
+squirrel IS fast
+
+bat ISA mammal
+bat IS small
+
+eagle ISA bird
+eagle IS big
+eagle IS fast
+eagle IS fierce
+
+owl ISA bird
+owl IS wise
+owl IS quiet
+
+robin ISA bird
+robin IS small
+robin IS colorful
+
+parrot ISA bird
+parrot IS colorful
+parrot IS clever
+
+rooster ISA bird
+rooster IS loud
+
+penguin ISA bird
+penguin IS small
+penguin IS cold
+
+shark ISA fish
+shark IS fast
+shark IS dangerous
+
+salmon ISA fish
+salmon IS fast
+
+goldfish ISA fish
+goldfish IS small
+goldfish IS colorful
+
+bee ISA insect
+bee IS small
+bee IS yellow
+
+ant ISA insect
+ant IS small
+ant IS strong
+
+spider ISA insect
+spider IS small
+
+butterfly ISA insect
+butterfly IS colorful
+butterfly IS small
+
+snake ISA reptile
+snake IS long
+snake IS dangerous
+
+frog ISA reptile
+frog IS small
+frog IS green
+
+worm ISA animal
+worm IS small
+worm IS long
+
+
+# ------------------------------------------------------------
+# 3. FOOD — ISA + IS properties
+# ------------------------------------------------------------
+
+apple ISA fruit
+apple IS red
+apple IS sweet
+apple IS round
+
+banana ISA fruit
+banana IS yellow
+banana IS sweet
+banana IS long
+
+orange ISA fruit
+orange IS sweet
+orange IS round
+
+mango ISA fruit
+mango IS yellow
+mango IS sweet
+
+grape ISA fruit
+grape IS small
+grape IS sweet
+grape IS purple
+
+strawberry ISA fruit
+strawberry IS red
+strawberry IS sweet
+strawberry IS small
+
+pear ISA fruit
+pear IS green
+pear IS sweet
+
+bread ISA food
+bread IS soft
+bread IS warm
+
+rice ISA food
+rice IS white
+rice IS small
+
+milk ISA food
+milk IS white
+milk IS cold
+
+egg ISA food
+egg IS white
+egg IS round
+
+cheese ISA food
+cheese IS yellow
+
+honey ISA food
+honey IS sweet
+honey IS golden
+
+nut ISA food
+nut IS small
+nut IS hard
+
+
+# ------------------------------------------------------------
+# 4. PEOPLE AND JOBS
+# ------------------------------------------------------------
+
+boy ISA person
+boy IS young
+
+girl ISA person
+girl IS young
+
+man ISA person
+man IS adult
+
+woman ISA person
+woman IS adult
+
+child ISA person
+child IS young
+
+teacher ISA person
+teacher IS kind
+teacher IS wise
+
+student ISA person
+student IS young
+
+doctor ISA person
+doctor IS wise
+doctor IS helpful
+
+farmer ISA person
+farmer IS strong
+farmer IS hardworking
+
+sailor ISA person
+sailor IS brave
+
+king ISA person
+king IS powerful
+
+queen ISA person
+queen IS powerful
+queen IS wise
+
+friend ISA person
+friend IS loyal
+friend IS kind
+
+leader ISA person
+leader IS wise
+leader IS strong
+
+astronaut ISA person
+astronaut IS brave
+astronaut IS smart
+
+
+# ------------------------------------------------------------
+# 5. OBJECTS AND PLACES
+# ------------------------------------------------------------
+
+car ISA vehicle
+car IS fast
+car IS big
+
+bike ISA vehicle
+bike IS small
+bike IS fast
+
+truck ISA vehicle
+truck IS big
+truck IS strong
+
+ship ISA vehicle
+ship IS big
+
+rocket ISA vehicle
+rocket IS fast
+
+book ISA object
+ball ISA object
+ball IS round
+
+pen ISA tool
+pencil ISA tool
+eraser ISA tool
+
+chair ISA furniture
+table ISA furniture
+table IS big
+
+house ISA building
+house IS warm
+
+school ISA building
+castle ISA building
+castle IS big
+castle IS old
+
+bridge ISA building
+bridge IS long
+bridge IS strong
+
+sword ISA weapon
+sword IS sharp
+sword IS long
+
+bow ISA weapon
+
+house IS warm
+school IS large
+
+park ISA place
+park IS green
+
+garden ISA place
+garden IS green
+garden IS quiet
+
+city ISA place
+city IS big
+city IS busy
+
+forest ISA place
+forest IS dark
+forest IS big
+
+mountain ISA place
+mountain IS big
+mountain IS tall
+mountain IS cold
+
+river ISA place
+river IS long
+river IS cold
+
+ocean ISA place
+ocean IS big
+ocean IS deep
+ocean IS cold
+
+cave ISA place
+cave IS dark
+cave IS cold
+
+village ISA place
+village IS small
+village IS quiet
+
+
+# ------------------------------------------------------------
+# 6. NATURE
+# ------------------------------------------------------------
+
+tree ISA plant
+tree IS tall
+tree IS green
+
+flower ISA plant
+flower IS colorful
+flower IS small
+
+grass ISA plant
+grass IS green
+grass IS soft
+
+coral ISA plant
+coral IS colorful
+
+sun ISA nature
+sun IS hot
+sun IS bright
+sun IS big
+
+moon ISA nature
+moon IS cold
+moon IS round
+moon IS bright
+
+star ISA nature
+star IS hot
+star IS bright
+
+sky ISA nature
+sky IS blue
+sky IS big
+
+rain ISA weather
+rain IS cold
+rain IS wet
+
+snow ISA weather
+snow IS cold
+snow IS white
+snow IS soft
+
+wind ISA weather
+wind IS fast
+wind IS cold
+
+storm ISA weather
+storm IS loud
+storm IS dangerous
+
+cloud ISA weather
+cloud IS grey
+cloud IS soft
+
+weather ISA nature
+
+
+# ------------------------------------------------------------
+# 7. FUNCTION WORDS AND GRAMMAR
+# (kept as single concepts — they exist but have no IS/ISA chain)
+# ------------------------------------------------------------
+
+the
+a
+an
+i
+you
+he
+she
+it
+we
+they
+and
+but
+or
+because
+in
+on
+at
+to
+from
+with
+is
+are
+was
+were
+has
+have
+
+
+# ------------------------------------------------------------
+# 8. QUALITIES (adjective category anchors)
+# These let IS relationships resolve to categories properly.
+# ------------------------------------------------------------
+
+big ISA size
+small ISA size
+tall ISA size
+long ISA size
+short ISA size
+round ISA shape
+sharp ISA shape
+
+red ISA color
+blue ISA color
+green ISA color
+yellow ISA color
+white ISA color
+black ISA color
+grey ISA color
+golden ISA color
+purple ISA color
+colorful ISA color
+orange ISA color
+
+hot ISA temperature
+cold ISA temperature
+warm ISA temperature
+wet ISA quality
+
+fast ISA speed
+slow ISA speed
+
+loud ISA quality
+quiet ISA quality
+bright ISA quality
+dark ISA quality
+deep ISA quality
+soft ISA quality
+hard ISA quality
+sticky ISA quality
+strong ISA quality
+weak ISA quality
+sharp ISA quality
+gentle ISA quality
+wild ISA quality
+friendly ISA quality
+kind ISA quality
+wise ISA quality
+brave ISA quality
+loyal ISA quality
+clever ISA quality
+fierce ISA quality
+dangerous ISA quality
+powerful ISA quality
+busy ISA quality
+helpful ISA quality
+independent ISA quality
+hardworking ISA quality
+sweet ISA taste
+bitter ISA taste
+sour ISA taste
+salty ISA taste
+
+young ISA age
+old ISA age
+adult ISA age
+new ISA age
+
+happy ISA feeling
+sad ISA feeling
+angry ISA feeling
+tired ISA feeling
+hungry ISA feeling
+calm ISA feeling
+scared ISA feeling
+
+
+# ------------------------------------------------------------
+# 9. LIKE RELATIONSHIPS (similarity — unidirectional)
+# ------------------------------------------------------------
+
+dog LIKE wolf
+wolf LIKE dog
+cat LIKE tiger
+apple LIKE pear
+ocean LIKE sea
+castle LIKE fortress
+king LIKE leader
+bee LIKE wasp
+shark LIKE dolphin
+eagle LIKE hawk
+bow LIKE sword
+
+
+# ------------------------------------------------------------
+# 10. NEGATIVE RELATIONSHIPS (explicit corrections)
+# ------------------------------------------------------------
+
+whale ISA_NOT fish
+bat ISA_NOT bird
+dolphin ISA_NOT fish
+spider ISA_NOT insect
+penguin ISA_NOT fish
+
+fire IS_NOT cold
+ice IS_NOT hot
+snow IS_NOT hot
+sun IS_NOT cold
+
+whale IS_NOT small
+mouse IS_NOT big
+elephant IS_NOT small
+
+
+# ------------------------------------------------------------
+# 11. LEADS CHAINS (common sense reasoning)
+# ------------------------------------------------------------
+
+hungry LEADS eat
+eat LEADS full
+full LEADS happy
+
+tired LEADS sleep
+sleep LEADS rest
+rest LEADS energy
+energy LEADS active
+
+rain LEADS wet
+wet LEADS cold
+cold LEADS shelter
+shelter LEADS safe
+
+danger LEADS fear
+fear LEADS caution
+caution LEADS safe
+
+question LEADS think
+think LEADS answer
+answer LEADS understand
+understand LEADS knowledge
+
+food LEADS eat
+eat LEADS alive
+alive LEADS grow
+
+
+# ------------------------------------------------------------
+# 12. EXPERIENCES (::)
+# ------------------------------------------------------------
+
+dog :: chase :: cat
+cat :: chase :: mouse
+dog :: catch :: ball
+dog :: dig :: garden
+dog :: bark
+cat :: climb :: tree
+cat :: hide
+eagle :: hunt :: rabbit
+wolf :: hunt :: deer
+bear :: catch :: fish
+bear :: hibernate
+bee :: make :: honey
+bee :: pollinate :: flower
+spider :: spin :: web
+squirrel :: climb :: tree
+squirrel :: bury :: nut
+dolphin :: swim
+shark :: hunt :: fish
+owl :: hunt :: mouse
+fox :: hunt :: rabbit
+horse :: gallop
+frog :: jump
+bird :: fly
+bird :: sing
+farmer :: grow :: food
+teacher :: teach :: student
+student :: learn
+sailor :: sail :: ocean
+astronaut :: explore :: space
+king :: rule

@@ -1,0 +1,164 @@
+# ============================================================
+# UPDATE 006 — EVENTS, WEATHER, FAMILY, BODY PARTS
+# Purpose:
+#  1. Add genuine EVENT-style sentences (verb-mediated, between two
+#     concepts) as raw material for the next feature, Experience-
+#     Based Learning (#32) — distinguishing "dog chase cat" (a
+#     one-time/recurring event) from "dog bark" (a static property).
+#     Not implemented yet, just deliberately seeding real examples.
+#  2. New taxonomy: weather/seasons.
+#  3. New vocabulary: family relations, body parts.
+#  4. Fill in missing properties for animals that were named early
+#     on but never really described (bird, fish, mouse, rabbit,
+#     horse, cow).
+# Run AFTER training.txt + update_002 + 003 + 004 + 005.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# EVENT-STYLE SENTENCES
+# Deliberately verb-mediated, subject-action-object shape, as
+# distinct as possible from plain property lines like "dog bark".
+# These are things that HAPPEN, not things that ARE.
+# ------------------------------------------------------------
+
+dog chase cat
+cat chase mouse
+bird eat worm
+boy kick ball
+girl throw ball
+dog catch ball
+cat catch mouse
+boy ride bike
+girl ride horse
+teacher teach student
+student ask teacher
+bird build nest
+bee make honey
+fish swim river
+rain fall sky
+wind blow tree
+sun melt snow
+child break window
+man drive car
+woman cook food
+dog dig garden
+
+
+# ------------------------------------------------------------
+# WEATHER / SEASONS TAXONOMY
+# ------------------------------------------------------------
+
+weather isa nature
+
+rain isa weather
+wind isa weather
+snow isa weather
+storm isa weather
+cloud isa weather
+
+snow white
+snow cold
+
+storm strong
+storm loud
+loud isa quality
+
+cloud
+cloud grey
+cloud sky
+
+season
+season isa time
+
+spring isa season
+summer isa season
+autumn isa season
+winter isa season
+
+spring warm
+summer hot
+autumn cool
+cool isa quality
+winter cold
+
+
+# ------------------------------------------------------------
+# FAMILY RELATIONS (new vocabulary)
+# ------------------------------------------------------------
+
+family
+family isa group
+
+father isa person
+mother isa person
+brother isa person
+sister isa person
+son isa person
+daughter isa person
+grandfather isa person
+grandmother isa person
+
+father man
+mother woman
+brother boy
+sister girl
+
+father family
+mother family
+brother family
+sister family
+
+
+# ------------------------------------------------------------
+# BODY PARTS (new vocabulary)
+# ------------------------------------------------------------
+
+body
+body isa thing
+
+head isa body_part
+hand isa body_part
+foot isa body_part
+eye isa body_part
+ear isa body_part
+nose isa body_part
+mouth isa body_part
+arm isa body_part
+leg isa body_part
+
+body_part isa thing
+
+eye see
+ear hear
+hear isa verb
+nose smell
+smell isa verb
+mouth talk
+hand take
+leg run
+foot walk
+
+
+# ------------------------------------------------------------
+# FILLING IN UNDERDESCRIBED ANIMALS
+# ------------------------------------------------------------
+
+bird small
+bird colorful
+
+fish small
+fish quiet
+
+mouse quiet
+mouse grey
+
+rabbit small
+rabbit fast
+rabbit soft
+
+horse tall
+horse strong
+
+cow big
+cow quiet

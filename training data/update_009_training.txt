@@ -1,0 +1,63 @@
+# ============================================================
+# UPDATE 009 — COMMON SENSE CHAINS (#39)
+# Purpose: deliberately seed a few more multi-step chains, similar
+# in spirit to the original "food -> eat -> alive -> grow" chain,
+# so the new Common Sense engine (common_sense.py) has richer real
+# material to find and narrate paths through. Also some genuinely
+# new vocabulary, as usual.
+#
+# Run AFTER training.txt + update_002 through update_008.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# A "SLEEP / REST" CHAIN
+# tired -> sleep -> rest -> energy -> awake
+# ------------------------------------------------------------
+
+tired sleep
+sleep rest
+rest energy
+energy awake
+awake active
+
+active isa quality
+
+
+# ------------------------------------------------------------
+# A "LEARNING" CHAIN
+# question -> ask -> answer -> understand -> knowledge
+# ------------------------------------------------------------
+
+question
+question isa thing
+question ask
+
+ask answer
+answer understand
+understand knowledge
+
+understand isa verb
+
+
+# ------------------------------------------------------------
+# A "WEATHER -> ACTIVITY" CHAIN
+# rain -> wet -> umbrella -> stay -> inside
+# ------------------------------------------------------------
+
+rain wet
+wet umbrella
+umbrella stay
+stay inside
+
+umbrella isa object
+inside isa thing
+
+
+# ------------------------------------------------------------
+# A FEW NEW WORDS USED ABOVE
+# ------------------------------------------------------------
+
+energy isa thing
+knowledge isa thing
+wet isa quality

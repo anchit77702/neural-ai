@@ -1,0 +1,94 @@
+# ============================================================
+# UPDATE 011 — CONVERSATION ENGINE (#40) TRAINING DATA
+# Purpose: fresh vocabulary to test the new converse.py engine,
+# specifically multi-turn context and lazy loading. Deliberately
+# adding new concept clusters that bridge across existing ones
+# so follow-up questions ("more", "?") have richer material.
+#
+# Run AFTER training.txt + update_002 through update_010.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# OCEAN / SEA CLUSTER (new domain)
+# ------------------------------------------------------------
+
+ocean isa nature
+sea isa nature
+ocean big
+ocean deep
+deep isa quality
+ocean cold
+
+wave isa ocean
+wave big
+
+shark isa fish
+shark fast
+shark dangerous
+dangerous isa quality
+
+dolphin isa mammal
+dolphin smart
+dolphin fast
+
+coral isa plant
+coral colorful
+coral ocean
+
+sailor isa person
+sailor brave
+brave isa quality
+
+ship isa vehicle
+ship big
+ship ocean
+
+dolphin :: swim :: ocean
+shark :: hunt :: fish
+sailor :: sail :: ocean
+
+
+# ------------------------------------------------------------
+# SPACE CLUSTER (new domain)
+# ------------------------------------------------------------
+
+space isa nature
+space dark
+space big
+
+star isa nature
+star hot
+star bright
+bright isa quality
+
+planet isa thing
+planet round
+planet big
+
+rocket isa vehicle
+rocket fast
+rocket space
+
+astronaut isa person
+astronaut brave
+astronaut space
+
+moon isa nature
+moon round
+moon cold
+
+rocket :: travel :: space
+astronaut :: explore :: space
+
+
+# ------------------------------------------------------------
+# CHAIN: danger -> careful -> safe -> calm
+# ------------------------------------------------------------
+
+dangerous needs careful
+careful needs safe
+safe needs calm
+calm isa quality
+safe isa quality
+careful isa quality

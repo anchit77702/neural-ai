@@ -1,0 +1,75 @@
+# ============================================================
+# UPDATE 008 — EXPLICIT EXPERIENCE SYNTAX ("::")
+# Purpose: test the new "subject :: verb :: object" syntax for
+# unambiguously teaching events, without needing to pre-tag the
+# verb separately first. Also a few genuinely new experiences and
+# vocabulary as usual.
+#
+# Syntax:
+#   subject :: verb :: object     (transitive event)
+#   subject :: verb               (intransitive event)
+#
+# Run AFTER training.txt + update_002 through update_007.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# NEW EVENTS VIA EXPLICIT SYNTAX
+# None of these verbs need to be pre-tagged — "::" declares them.
+# ------------------------------------------------------------
+
+owl :: hunt :: mouse
+fox :: hunt :: rabbit
+spider :: catch :: fly
+bird :: build :: nest
+squirrel :: bury :: nut
+squirrel :: climb :: tree
+bee :: pollinate :: flower
+wolf :: howl
+rooster :: crow
+frog :: jump
+snake :: hide
+deer :: graze
+horse :: gallop
+fish :: swim
+owl :: sleep
+bear :: catch :: fish
+bear :: hibernate
+spider :: spin :: web
+
+
+# ------------------------------------------------------------
+# NEW VOCABULARY NEEDED ABOVE
+# ------------------------------------------------------------
+
+spider isa insect
+spider small
+
+squirrel isa mammal
+squirrel small
+squirrel fast
+
+wolf isa mammal
+wolf wild
+wolf grey
+
+rooster isa bird
+rooster loud
+
+frog isa animal
+frog small
+frog green
+
+snake isa animal
+snake long
+
+bear isa mammal
+bear big
+bear strong
+
+nut isa food
+nut small
+
+web isa object
+web sticky
+sticky isa quality

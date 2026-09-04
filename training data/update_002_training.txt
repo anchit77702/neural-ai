@@ -1,0 +1,109 @@
+# ============================================================
+# UPDATE 002 — NEW TRAINING DATA
+# Purpose: test the new Activation Engine with richer, deeper
+# chains of connection, and add a fresh vocabulary cluster
+# (learning / school) that links back into existing concepts.
+# This file is meant to be run AFTER training.txt, not instead
+# of it — wake_up() will load the existing 209 neurons first.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# CHAIN CONCEPTS
+# Matches roadmap #31 (Chain Training) and #39 (Common Sense):
+# food -> eat -> alive, so multi-hop reasoning has something
+# real to walk through later.
+# ------------------------------------------------------------
+
+food
+food eat
+eat alive
+alive grow
+grow change
+
+plant
+plant grow
+plant alive
+plant green
+
+# ------------------------------------------------------------
+# NEW CLUSTER: LEARNING / SCHOOL
+# Deliberately links back into existing concepts (school, book,
+# teacher, student, read, write already exist) while adding new
+# ones, so consolidation has fresh overlap to discover and the
+# activation engine has new paths to spread through.
+# ------------------------------------------------------------
+
+lesson
+lesson school noun
+lesson learn
+
+learn
+learn verb school
+learn knowledge
+
+knowledge
+knowledge learn mind
+
+homework
+homework school noun
+homework write
+
+exam
+exam school noun
+exam test
+
+test
+test school noun
+test exam
+
+pencil
+pencil object tool
+pencil noun
+pencil write
+
+eraser
+eraser object tool
+eraser noun
+
+class
+class school noun
+class learn
+
+friend class
+teacher class
+student class
+
+# ------------------------------------------------------------
+# NEW CLUSTER: TIME WORDS
+# Function-word style cluster, similar treatment to articles/
+# pronouns — tagged explicitly since they won't emerge from
+# co-occurrence alone with this little data.
+# ------------------------------------------------------------
+
+today time
+tomorrow time
+yesterday time
+morning time
+night time
+day time
+week time
+
+# ------------------------------------------------------------
+# NEW SENTENCES
+# More raw co-occurrence experience, deliberately touching both
+# old vocabulary (school, book, teacher) and new (lesson, exam,
+# pencil) so the activation engine has fresh bridges to walk.
+# ------------------------------------------------------------
+
+the teacher gives lesson
+the student writes homework
+the boy uses pencil
+the girl takes exam
+plants need water
+plants need sun
+fish need water
+all animals need food
+the teacher works school
+today is sunny
+tomorrow is monday

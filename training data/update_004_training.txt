@@ -1,0 +1,128 @@
+# ============================================================
+# UPDATE 004 — DESCRIPTIVE PROPERTIES FOR SENTENCE CONSTRUCTION
+# Purpose: test the new Sentence Construction engine (#37).
+#
+# Earlier updates built strong is-a taxonomies (apple->fruit->food)
+# but most concepts never got real descriptive properties (color,
+# taste, size, etc.) directly linked. This update fixes that gap
+# with genuine new property facts, plus some brand new concepts so
+# the neuron count keeps growing too.
+#
+# Run AFTER training.txt + update_002 + update_003.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# FRUIT PROPERTIES
+# ------------------------------------------------------------
+
+apple red
+apple sweet
+apple round
+
+banana yellow
+banana sweet
+banana long
+
+orange sweet
+orange round
+
+mango yellow
+mango sweet
+
+
+# ------------------------------------------------------------
+# ANIMAL PROPERTIES
+# ------------------------------------------------------------
+
+dog big
+dog loyal
+loyal isa quality
+
+cat small
+cat quiet
+quiet isa quality
+
+mouse small
+mouse fast
+
+horse big
+horse fast
+
+lion big
+lion fierce
+fierce isa quality
+
+
+# ------------------------------------------------------------
+# OBJECT PROPERTIES
+# ------------------------------------------------------------
+
+ball round
+ball small
+
+table big
+table hard
+
+chair hard
+
+car fast
+car big
+
+bike small
+bike fast
+
+pen small
+pen hard
+
+
+# ------------------------------------------------------------
+# NATURE PROPERTIES
+# ------------------------------------------------------------
+
+sun hot
+sun big
+
+moon white
+moon round
+
+sky blue
+sky big
+
+tree tall
+tree green
+
+flower small
+flower colorful
+colorful isa quality
+
+river long
+river blue
+
+mountain tall
+mountain big
+
+
+# ------------------------------------------------------------
+# NEW QUALITY/SHAPE/SIZE WORDS (genuinely new vocabulary)
+# ------------------------------------------------------------
+
+round shape
+long size
+shape isa quality
+
+
+# ------------------------------------------------------------
+# A FEW MORE PEOPLE PROPERTIES
+# ------------------------------------------------------------
+
+teacher kind
+kind isa quality
+
+student smart
+smart isa quality
+
+boy young
+girl young
+man tall
+woman tall

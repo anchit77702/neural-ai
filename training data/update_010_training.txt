@@ -1,0 +1,36 @@
+# ============================================================
+# UPDATE 010 — FIX FOR UPDATE 009's CHAIN CONNECTIONS
+# Purpose: update_009 tried to seed chains like "tired -> sleep ->
+# rest -> energy -> awake" using plain 2-word lines (e.g. "tired
+# sleep"). This silently failed for common_sense.py's purposes,
+# because several of those words ("sleep", "ask", "understand")
+# were ALREADY tagged as verbs from earlier updates, so the event-
+# detection system (#32) correctly intercepted those lines and
+# stored them as Experiences instead of property links — making
+# them invisible to common_sense.py, which only walks links/
+# internal_links (documented as a known limitation in
+# common_sense.py).
+#
+# This update re-teaches the same chains using a neutral middle
+# word ("needs") that ISN'T a known verb, so these lines reliably
+# become property links instead of being intercepted as events.
+#
+# Run AFTER training.txt + update_002 through update_009.
+# ============================================================
+
+needs isa quality
+
+tired needs sleep
+sleep needs rest
+rest needs energy
+energy needs awake
+
+question needs answer
+answer needs understanding
+understanding needs knowledge
+
+understanding isa thing
+
+rain needs umbrella
+umbrella needs stay
+stay needs inside

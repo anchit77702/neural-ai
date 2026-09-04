@@ -1,0 +1,538 @@
+# ============================================================
+# GROWING BRAIN - VOCABULARY TRAINING FILE
+# Goal: take the brain from empty to having enough vocabulary,
+# basic categories (grammar), and number sense to recognize
+# every word in a simple English paragraph.
+#
+# Layers, in order:
+#   1. Grammar anchors (explicit) - seed noun/verb/number/etc.
+#   2. Nouns - people, animals, objects, places, nature
+#   3. Verbs - actions
+#   4. Adjectives - qualities, sizes, colors, feelings
+#   5. Numbers - one through ten, plus quantity words
+#   6. Function words - articles, pronouns, prepositions, conjunctions
+#   7. Simple sentences - real word co-occurrence as raw experience
+#
+# Lines starting with # are comments and are skipped by trainer.py
+# ============================================================
+
+
+# ------------------------------------------------------------
+# LAYER 1: GRAMMAR ANCHORS (explicit)
+# A handful of words are directly tagged with their grammatical
+# category. This gives consolidation a head start - "noun",
+# "verb", "number", "color" etc. become real hub concepts
+# immediately instead of only emerging by luck.
+# ------------------------------------------------------------
+
+cat noun
+dog noun
+boy noun
+girl noun
+run verb
+eat verb
+sleep verb
+one number
+two number
+red color
+the article
+he pronoun
+
+
+# ------------------------------------------------------------
+# LAYER 2: NOUNS
+# People, animals, objects, places, nature. Each connects to
+# properties so word-class hubs (noun, animal, object, place,
+# person) can emerge through consolidation on top of the
+# anchors above.
+# ------------------------------------------------------------
+
+# --- people ---
+boy
+boy person young
+boy noun
+
+girl
+girl person young
+girl noun
+
+man
+man person adult
+man noun
+
+woman
+woman person adult
+woman noun
+
+child
+child person young
+child noun
+
+friend
+friend person
+friend noun
+
+teacher
+teacher person job
+teacher noun
+
+student
+student person job
+student noun
+
+# --- animals ---
+cat
+cat animal pet
+cat noun
+
+dog
+dog animal pet
+dog noun
+
+bird
+bird animal fly
+bird noun
+
+fish
+fish animal swim
+fish noun
+
+horse
+horse animal big
+horse noun
+
+cow
+cow animal big
+cow noun
+
+mouse
+mouse animal small
+mouse noun
+
+rabbit
+rabbit animal small
+rabbit noun
+
+lion
+lion animal wild
+lion noun
+
+# --- food ---
+apple
+apple food fruit
+apple noun
+
+banana
+banana food fruit
+banana noun
+
+bread
+bread food
+bread noun
+
+rice
+rice food
+rice noun
+
+milk
+milk food drink
+milk noun
+
+water
+water drink
+water noun
+
+egg
+egg food
+egg noun
+
+cheese
+cheese food
+cheese noun
+
+# --- objects ---
+ball
+ball object toy
+ball noun
+
+book
+book object
+book noun
+
+chair
+chair object furniture
+chair noun
+
+table
+table object furniture
+table noun
+
+door
+door object
+door noun
+
+window
+window object
+window noun
+
+car
+car object vehicle
+car noun
+
+bike
+bike object vehicle
+bike noun
+
+pen
+pen object tool
+pen noun
+
+box
+box object
+box noun
+
+bag
+bag object
+bag noun
+
+# --- places ---
+house
+house place
+house noun
+
+school
+school place
+school noun
+
+park
+park place outside
+park noun
+
+city
+city place big
+city noun
+
+room
+room place inside
+room noun
+
+garden
+garden place outside
+garden noun
+
+street
+street place outside
+street noun
+
+# --- nature ---
+sun
+sun nature sky
+sun noun
+
+moon
+moon nature sky
+moon noun
+
+sky
+sky nature
+sky noun
+
+tree
+tree nature plant
+tree noun
+
+flower
+flower nature plant
+flower noun
+
+rain
+rain nature weather
+rain noun
+
+wind
+wind nature weather
+wind noun
+
+mountain
+mountain nature place
+mountain noun
+
+river
+river nature place
+river noun
+
+
+# ------------------------------------------------------------
+# LAYER 3: VERBS
+# Actions, each connected to what they are typically done with
+# or how, so verbs cluster toward related nouns and adjectives.
+# ------------------------------------------------------------
+
+run
+run verb fast
+run verb
+
+walk
+walk verb slow
+walk verb
+
+eat
+eat verb food
+eat verb
+
+drink
+drink verb water
+drink verb
+
+sleep
+sleep verb tired
+sleep verb
+
+read
+read verb book
+read verb
+
+write
+write verb pen
+write verb
+
+play
+play verb fun
+play verb
+
+sit
+sit verb chair
+sit verb
+
+stand
+stand verb
+stand verb
+
+jump
+jump verb
+jump verb
+
+swim
+swim verb water
+swim verb
+
+fly
+fly verb sky
+fly verb
+
+look
+look verb see
+look verb
+
+see
+see verb look
+see verb
+
+talk
+talk verb speak
+talk verb
+
+speak
+speak verb talk
+speak verb
+
+think
+think verb mind
+think verb
+
+know
+know verb mind
+know verb
+
+like
+like verb feeling
+like verb
+
+love
+love verb feeling
+love verb
+
+want
+want verb feeling
+want verb
+
+go
+go verb move
+go verb
+
+come
+come verb move
+come verb
+
+give
+give verb
+give verb
+
+take
+take verb
+take verb
+
+make
+make verb
+make verb
+
+open
+open verb door
+open verb
+
+close
+close verb door
+close verb
+
+bark
+bark verb dog
+bark verb
+
+meow
+meow verb cat
+meow verb
+
+
+# ------------------------------------------------------------
+# LAYER 4: ADJECTIVES
+# Qualities, sizes, colors, feelings.
+# ------------------------------------------------------------
+
+red color
+blue color
+green color
+yellow color
+black color
+white color
+
+big size
+small size
+tall size
+short size
+
+happy feeling
+sad feeling
+angry feeling
+tired feeling
+hungry feeling
+
+fast speed
+slow speed
+
+hot temperature
+cold temperature
+
+old age
+young age
+new age
+
+good quality
+bad quality
+
+sweet taste
+soft texture
+hard texture
+
+
+# ------------------------------------------------------------
+# LAYER 5: NUMBERS
+# Counting words, all anchored to the "number" category.
+# ------------------------------------------------------------
+
+one number
+two number
+three number
+four number
+five number
+six number
+seven number
+eight number
+nine number
+ten number
+
+many number group
+few number group
+some number group
+all number group
+
+
+# ------------------------------------------------------------
+# LAYER 6: FUNCTION WORDS
+# Articles, pronouns, prepositions, conjunctions. These rarely
+# co-occur in a pattern consolidation could find on its own with
+# this little data, so they are tagged explicitly.
+# ------------------------------------------------------------
+
+the article
+a article
+an article
+
+i pronoun
+you pronoun
+he pronoun
+she pronoun
+it pronoun
+we pronoun
+they pronoun
+
+in preposition
+on preposition
+under preposition
+near preposition
+with preposition
+to preposition
+from preposition
+at preposition
+
+and conjunction
+but conjunction
+or conjunction
+because conjunction
+
+is verb
+are verb
+was verb
+were verb
+has verb
+have verb
+
+
+# ------------------------------------------------------------
+# LAYER 7: SIMPLE SENTENCES AS EXPERIENCE
+# Short, real sentences taught as multi-word lines. The FIRST
+# word of each line becomes the "parent" in this engine, so
+# these are framed as the subject linking to the rest of the
+# sentence's words - this is raw co-occurrence data for the
+# brain to associate, not grammar parsing.
+# ------------------------------------------------------------
+
+cat sat mat
+dog ran park
+boy read book
+girl ate apple
+sun is hot
+moon is bright
+bird can fly
+fish can swim
+rain falls sky
+tree has leaves
+flower is red
+water is cold
+the cat is small
+the dog is big
+the boy is happy
+the girl is tall
+he likes apple
+she likes banana
+they play ball
+we eat bread
+the man drinks water
+the woman reads book
+the child sleeps room
+a bird sings tree
+the sun gives light
+the moon gives light
+two cats sleep house
+three dogs run park
+the teacher helps student
+the student reads book

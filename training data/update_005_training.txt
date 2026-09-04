@@ -1,0 +1,39 @@
+# ============================================================
+# UPDATE 005 — CONVERSATION ENGINE TEST DATA
+# Purpose: a small, fresh taxonomy + properties specifically so
+# talk.py has brand new concepts to be asked about, not just
+# concepts it was hardcoded to demo with.
+# Run AFTER training.txt + update_002 + update_003 + update_004.
+# ============================================================
+
+whale isa mammal
+whale big
+whale blue
+
+shark isa fish
+shark fast
+shark grey
+
+bee isa insect
+insect isa animal
+bee small
+bee yellow
+
+ant isa insect
+ant small
+ant black
+
+castle isa building
+building isa object
+castle old
+castle big
+
+bridge isa building
+bridge long
+bridge strong
+strong isa quality
+
+king isa person
+king old
+queen isa person
+queen kind

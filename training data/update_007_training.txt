@@ -1,0 +1,100 @@
+# ============================================================
+# UPDATE 007 — EXPERIENCE-BASED LEARNING (#32)
+# Purpose: tag action words from update 006's event sentences as
+# verbs (so the new event-detection mechanism actually recognizes
+# them), then add fresh event sentences to genuinely exercise the
+# new Experience storage. Also some new vocabulary as usual.
+#
+# NOTE ON HOW THIS WORKS: a line like "dog chase cat" is now stored
+# as an EXPERIENCE instead of a property link, but ONLY if "chase"
+# has already been tagged as a verb earlier in this same file (or
+# in a previous one). That's why the verb tags come first below.
+#
+# Run AFTER training.txt + update_002 through update_006.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# TAG EXISTING ACTION WORDS AS VERBS
+# These words were already used in update_006's event sentences,
+# but were never tagged, so those sentences became plain property
+# links instead of Experiences. Tagging them now means any FUTURE
+# re-teaching of those sentences will be correctly captured as
+# Experiences. (Past data isn't retroactively changed — only new
+# lines processed after this point benefit.)
+# ------------------------------------------------------------
+
+chase isa verb
+kick isa verb
+throw isa verb
+catch isa verb
+ride isa verb
+teach isa verb
+build isa verb
+blow isa verb
+melt isa verb
+cook isa verb
+dig isa verb
+ask isa verb
+fall isa verb
+hunt isa verb
+hide isa verb
+climb isa verb
+push isa verb
+pull isa verb
+carry isa verb
+follow isa verb
+
+
+# ------------------------------------------------------------
+# RE-TEACH KEY EVENTS NOW THAT VERBS ARE TAGGED
+# Now that the verbs above are known, these lines will correctly
+# become Experiences instead of plain links.
+# ------------------------------------------------------------
+
+dog chase cat
+cat chase mouse
+bird eat worm
+boy kick ball
+girl throw ball
+dog catch ball
+teacher teach student
+dog dig garden
+
+
+# ------------------------------------------------------------
+# NEW EVENTS (genuinely new experiences, not re-teaching)
+# ------------------------------------------------------------
+
+lion hunt deer
+cat hide box
+boy climb tree
+girl push swing
+dog pull leash
+child carry bag
+dog follow boy
+bird follow river
+fish hide rock
+mouse hide hole
+boy fall ground
+rain fall ground
+girl ask teacher
+teacher ask student
+king ride horse
+queen ride car
+
+
+# ------------------------------------------------------------
+# A FEW NEW CONCEPTS NEEDED ABOVE
+# ------------------------------------------------------------
+
+deer isa mammal
+deer fast
+
+hole isa thing
+rock isa thing
+ground isa thing
+swing isa object
+leash isa object
+worm isa animal
+worm small
