@@ -40,6 +40,10 @@ The trainer writes generated state to the local `memory/` folder and regenerates
 
 ## Visual demo
 
+![Selected sample graph concepts and relationships](docs/knowledge-graph-example.svg)
+
+This static diagram shows selected actual edges from the bundled graph, including its category chain and experience relationships.
+
 The repository includes [an example HTML graph](brain_graph.html). After training, open the regenerated graph in a browser to inspect learned nodes and connections.
 
 ## Limitations
