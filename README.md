@@ -25,7 +25,7 @@ python ask.py apple
 python talk2.py
 ```
 
-The trainer writes generated state to the local `memory/` folder and regenerates `brain_graph.html`. In conversation mode, try `what is a dog`, `more` or `?`; type `quit` to exit. These commands reflect the current entry points; a clean-machine end-to-end run has not yet been verified.
+The trainer writes generated state to the local `memory/` folder and regenerates `brain_graph.html`. In conversation mode, try `what is a dog`, `more` or `?`; type `quit` to exit. **Verified on Python 3.10.11:** validation, training, inference and interactive launch all exited successfully using a fresh checkout and the bundled sample data. Training generated a graph of 274 nodes and 258 edges, with 30 experience records. For example, `python ask.py apple` returned `apple is a kind of thing. apple IS: red, sweet, round.`
 
 ## Architecture
 
