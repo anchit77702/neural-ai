@@ -1,5 +1,7 @@
 # GrowingBrain — Experimental Knowledge Graph
 
+[Tagged release: v0.1-prototype](https://github.com/anchit77702/neural-ai/releases/tag/v0.1-prototype) — Download the verified research prototype source.
+
 A Python prototype that learns concepts and explicit relationships from text, stores them locally, and explores how graph-based reasoning can produce explanations.
 
 **Status:** Research prototype, not a production LLM or a general-purpose assistant.
